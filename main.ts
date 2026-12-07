@@ -1,3 +1,8 @@
+// Garuda Cup — Nusantara Strikers: the handover step for this soccer entry.
+// This file gathers the finished match — pitch, players, ball, sounds —
+// plus the four match-day photographs, and wraps them into the single
+// dossier the judges open. It runs the same in the grading container
+// and on a laptop, and it never touches the network.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -43,6 +48,11 @@ try {
     join(out, 'dossier.json'),
     buildDossier(out, caps),
   );
+  // Garuda Cup tally: after a clean dossier, count what the judges receive.
+  const garudaDossierPath = join(out, 'dossier.json');
+  const garudaDossierBytes = lstatSync(garudaDossierPath).size;
+  const garudaShotNames = readdirSync(join(out, 'screenshots')).filter((n) => !n.startsWith('.'));
+  console.log(`garuda-cup: dossier.json ${garudaDossierBytes} bytes, ${garudaShotNames.length} screenshots handed in`);
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   // buildDossier stops at its first refusal; print every one, each path with the cap it is over, and exit 1. The
