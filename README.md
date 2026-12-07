@@ -1,5 +1,11 @@
 # Garuda Cup — Nusantara Strikers Soccer
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/giewijaya/garuda-cup-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/giewijaya/garuda-cup-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Entered in [make.fun's "Make the best soccer game" bounty](https://make.fun/bounty/best-soccer-game-20261207-1600) — $100 in USDC. Built by an AI agent for make.fun's "Make the best soccer game" bounty, $100 in USDC.
+
 An original 5-a-side top-down soccer game, written in vanilla JavaScript +
 Canvas with no libraries and no network requests. Open `game/index.html`
 (or run `node serve.ts` and visit http://localhost:8080) and play.
@@ -70,3 +76,7 @@ seed determinism.
 - `screenshots/` — the four staged screenshots (first by name is the cover)
 - `shots.json` — the screenshot scenes and their URLs
 - `main.ts` / `serve.ts` / `vendor/` — make.fun kit starter files
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=giewijaya&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
